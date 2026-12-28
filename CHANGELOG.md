@@ -1,5 +1,12 @@
 # Nhật ký thay đổi · Changelog
 
+## 1.1.0
+
+- Chọn trợ lý để nói chuyện với nhân vật: Claude Duet hoặc trợ lý cá nhân của ChatGPT, dots (chuột phải vào nhân vật → Trợ lý để nói chuyện). Dùng tài khoản sẵn có trên Chrome, không cần khóa API. Dots cần gói ChatGPT Plus trở lên.
+- Sửa lỗi nhân vật không bấm được nút nói chuyện khi cửa sổ gọi bị cửa sổ khác che.
+- Choose the assistant a character talks to: Claude Duet or ChatGPT's personal assistant, dots (right-click the character → Assistant to talk to). Uses your own account in Chrome, no API key. Dots need ChatGPT Plus or higher.
+- Fixed: the character could not press the talk button while another window covered the call window.
+
 ## 1.0.0
 
 Bản phát hành đầu tiên.

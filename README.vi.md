@@ -13,7 +13,7 @@ Thanh ứng dụng sống động cho Windows 10 và 11. Constellation thay cho 
 - **Ứng dụng theo cụm.** Trình duyệt kèm hồ sơ, ứng dụng hằng ngày, liên lạc và AI. Kéo để sắp xếp, chuột phải có đủ lệnh như taskbar Windows, rê chuột để xem trước cửa sổ.
 - **Nhìn là biết.** Số tin chưa đọc, tiến độ tải, CPU, RAM, GPU, mạng, âm thanh, pin, và ứng dụng nào đang dùng micro.
 - **Hạn mức AI.** Vòng tròn cho biết gói ChatGPT/Codex, Claude hay Antigravity còn bao nhiêu. Xem [docs/limits.md](docs/limits.md).
-- **Bạn nhỏ có tính cách riêng.** Hổ Này thích lăn lộn. Chuột Mít nhát và mê phô mai. Trâu Mầm điềm đạm, quẩy lúa. Mèo Mơ rình con trỏ chuột. Rồng Mây cưỡi mây, phun lửa. Rắn Sim cầm kính lúp soi manh mối. Ngựa Gió nhảy rào. Dê Bông thấy gì chồng lên là leo. Khỉ Bắp đu cửa sổ. Gà Nắng gáy và rung chuông báo giờ. Cún Đốm đuổi bóng. Heo Bơ ăn, lăn và ngủ trên quả bơ. Chọn một bạn, hoặc để nhân vật theo con giáp của năm. Chọn được cách gọi là anh hay chị. Bạn nào cũng báo tin nhắn mới và nhấc lên được bằng chuột. Bấm vào để gọi thoại Claude Duet trên Chrome.
+- **Bạn nhỏ có tính cách riêng.** Hổ Này thích lăn lộn. Chuột Mít nhát và mê phô mai. Trâu Mầm điềm đạm, quẩy lúa. Mèo Mơ rình con trỏ chuột. Rồng Mây cưỡi mây, phun lửa. Rắn Sim cầm kính lúp soi manh mối. Ngựa Gió nhảy rào. Dê Bông thấy gì chồng lên là leo. Khỉ Bắp đu cửa sổ. Gà Nắng gáy và rung chuông báo giờ. Cún Đốm đuổi bóng. Heo Bơ ăn, lăn và ngủ trên quả bơ. Chọn một bạn, hoặc để nhân vật theo con giáp của năm. Chọn được cách gọi là anh hay chị. Bạn nào cũng báo tin nhắn mới và nhấc lên được bằng chuột. Bấm vào để nói chuyện với trợ lý bạn chọn trên Chrome: Claude Duet, hoặc trợ lý cá nhân của bạn trong ChatGPT (dots).
 - **Nhiều màn hình.** Tự nhận các màn hình đang cắm, vẽ thành sơ đồ trong Cài đặt; chọn riêng cạnh dưới mỗi màn hiện gì.
 - **Hai thứ tiếng,** Việt và Anh, có giao diện sáng và tối.
 
@@ -30,11 +30,11 @@ Bộ cài chưa có chứng chỉ ký số trả phí nên Windows có thể bá
 
 ## Quyền riêng tư
 
-Constellation không có tài khoản, không quảng cáo, không thu thập dữ liệu và không tự kết nối mạng. Để vẽ thanh, ứng dụng đọc ngay trên máy: tiêu đề cửa sổ, số thông báo, ứng dụng nào đang dùng micro, và nếu máy có Claude Code thì đọc phần cuối của phiên làm việc gần nhất để báo khi xong việc. Những thứ này không được lưu lại hay gửi đi đâu. Khi gọi thoại, ứng dụng mở trang Claude Duet trong Chrome và bấm nút nói chuyện giúp. Cài đặt và nhật ký lỗi nằm trong `%LOCALAPPDATA%\Constellation`. Trang web và công cụ dòng lệnh chính thức của các dịch vụ AI chỉ kết nối tới dịch vụ của chúng khi bạn dùng tính năng đó.
+Constellation không có tài khoản, không quảng cáo, không thu thập dữ liệu và không tự kết nối mạng. Để vẽ thanh, ứng dụng đọc ngay trên máy: tiêu đề cửa sổ, số thông báo, ứng dụng nào đang dùng micro, và nếu máy có Claude Code thì đọc phần cuối của phiên làm việc gần nhất để báo khi xong việc. Những thứ này không được lưu lại hay gửi đi đâu. Khi nói chuyện với nhân vật, ứng dụng mở trang của trợ lý bạn chọn (Claude Duet hoặc ChatGPT) trong Chrome, dùng tài khoản của chính bạn ở đó, và bấm nút nói chuyện giúp. Không cần khóa API. Cài đặt và nhật ký lỗi nằm trong `%LOCALAPPDATA%\Constellation`. Trang web và công cụ dòng lệnh chính thức của các dịch vụ AI chỉ kết nối tới dịch vụ của chúng khi bạn dùng tính năng đó.
 
 ## Yêu cầu
 
-Windows 10 (bản 1903 trở lên) hoặc Windows 11, 64-bit, không phải cài thêm gì. Thanh dùng khoảng 140 MB RAM với ba màn hình nên máy 8 GB là đủ; nếu bộ xử lý yếu, chọn **… → Giao diện → Ánh sáng đứng yên**. Gọi Claude Duet cần Google Chrome và tài khoản Claude.
+Windows 10 (bản 1903 trở lên) hoặc Windows 11, 64-bit, không phải cài thêm gì. Thanh dùng khoảng 140 MB RAM với ba màn hình nên máy 8 GB là đủ; nếu bộ xử lý yếu, chọn **… → Giao diện → Ánh sáng đứng yên**. Nói chuyện với trợ lý cần Google Chrome và tài khoản của trợ lý đó (Claude hoặc ChatGPT; dots cần gói ChatGPT Plus trở lên).
 
 ## Giấy phép
 
