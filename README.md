@@ -34,7 +34,7 @@ Constellation has no account, no advertising and no telemetry, and makes no netw
 
 ## Requirements
 
-Windows 10 (version 1903 or later) or Windows 11, 64-bit. Nothing else has to be installed. The bar uses about 60 MB of memory with three screens, as shown in Task Manager, so a computer with 8 GB is plenty; on a slow processor choose **… → Appearance → Still light**. Talking to an assistant needs Google Chrome and an account with that assistant (Claude or ChatGPT; dots need ChatGPT Plus or higher).
+Windows 10 (version 1903 or later) or Windows 11, 64-bit. Nothing else has to be installed. The bar uses an estimated 20–30 MB of memory with one screen and about 60 MB with three (as shown in Task Manager), and about 0.3% of the CPU on average, so a computer with 8 GB is plenty; on a slow processor choose **… → Appearance → Still light**. Talking to an assistant needs Google Chrome and an account with that assistant (Claude or ChatGPT; dots need ChatGPT Plus or higher).
 
 ## License
 

@@ -34,7 +34,7 @@ Constellation không có tài khoản, không quảng cáo, không thu thập d�
 
 ## Yêu cầu
 
-Windows 10 (bản 1903 trở lên) hoặc Windows 11, 64-bit, không phải cài thêm gì. Thanh chỉ dùng khoảng 60 MB RAM với ba màn hình (theo Task Manager) nên máy 8 GB là đủ; nếu bộ xử lý yếu, chọn **… → Giao diện → Ánh sáng đứng yên**. Nói chuyện với trợ lý cần Google Chrome và tài khoản của trợ lý đó (Claude hoặc ChatGPT; dots cần gói ChatGPT Plus trở lên).
+Windows 10 (bản 1903 trở lên) hoặc Windows 11, 64-bit, không phải cài thêm gì. Thanh dùng ước tính 20–30 MB RAM với một màn hình, khoảng 60 MB với ba màn hình (theo Task Manager), CPU trung bình khoảng 0,3%, nên máy 8 GB là đủ; nếu bộ xử lý yếu, chọn **… → Giao diện → Ánh sáng đứng yên**. Nói chuyện với trợ lý cần Google Chrome và tài khoản của trợ lý đó (Claude hoặc ChatGPT; dots cần gói ChatGPT Plus trở lên).
 
 ## Giấy phép
 
