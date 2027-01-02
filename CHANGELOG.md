@@ -1,5 +1,12 @@
 # Nhật ký thay đổi · Changelog
 
+## 1.2.0
+
+- Thẻ phần cứng có thêm nhiệt độ CPU, cạnh nhiệt độ GPU đã có. Số lấy từ cảm biến nhiệt mà Windows cung cấp sẵn, không cần driver hay quyền quản trị; máy nào không có thì để trống.
+- Điều khiển nhạc và video ngay trong thẻ phần cứng: tên bài, ảnh bìa, lùi, phát hoặc tạm dừng, tới. Dùng được với YouTube trên trình duyệt, Spotify và các trình phát mà Windows nhận ra.
+- CPU temperature on the hardware card, next to the GPU temperature it already had. It comes from the thermal sensor Windows itself reports, with no driver and no administrator rights; it stays empty on PCs without one.
+- Song and video controls on the hardware card: title, cover, previous, play or pause, next. Works with YouTube in a browser, Spotify, and other players Windows recognizes.
+
 ## 1.1.0
 
 - Chọn trợ lý để nói chuyện với nhân vật: Claude Duet hoặc trợ lý cá nhân của ChatGPT, dots (chuột phải vào nhân vật → Trợ lý để nói chuyện). Dùng tài khoản sẵn có trên Chrome, không cần khóa API. Dots cần gói ChatGPT Plus trở lên.

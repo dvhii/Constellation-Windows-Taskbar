@@ -11,7 +11,8 @@ Thanh ứng dụng sống động cho Windows 10 và 11. Constellation thay cho 
 ## Có gì
 
 - **Ứng dụng theo cụm.** Trình duyệt kèm hồ sơ, ứng dụng hằng ngày, liên lạc và AI. Kéo để sắp xếp, chuột phải có đủ lệnh như taskbar Windows, rê chuột để xem trước cửa sổ.
-- **Nhìn là biết.** Số tin chưa đọc, tiến độ tải, CPU, RAM, GPU, mạng, âm thanh, pin, và ứng dụng nào đang dùng micro.
+- **Nhạc và video trong tầm tay.** Rê chuột vào cột phần cứng để xem bài đang phát trên YouTube trong trình duyệt hay Spotify, lùi, tạm dừng hoặc chuyển bài.
+- **Nhìn là biết.** Số tin chưa đọc, tiến độ tải, CPU, RAM, GPU kèm nhiệt độ, mạng, âm thanh, pin, và ứng dụng nào đang dùng micro.
 - **Hạn mức AI.** Vòng tròn cho biết gói ChatGPT/Codex, Claude hay Antigravity còn bao nhiêu. Xem [docs/limits.md](docs/limits.md).
 - **Bạn nhỏ có tính cách riêng.** Hổ Này thích lăn lộn. Chuột Mít nhát và mê phô mai. Trâu Mầm điềm đạm, quẩy lúa. Mèo Mơ rình con trỏ chuột. Rồng Mây cưỡi mây, phun lửa. Rắn Sim cầm kính lúp soi manh mối. Ngựa Gió nhảy rào. Dê Bông thấy gì chồng lên là leo. Khỉ Bắp đu cửa sổ. Gà Nắng gáy và rung chuông báo giờ. Cún Đốm đuổi bóng. Heo Bơ ăn, lăn và ngủ trên quả bơ. Chọn một bạn, hoặc để nhân vật theo con giáp của năm. Chọn được cách gọi là anh hay chị. Bạn nào cũng báo tin nhắn mới và nhấc lên được bằng chuột. Bấm vào để nói chuyện với trợ lý bạn chọn trên Chrome: Claude Duet, hoặc trợ lý cá nhân của bạn trong ChatGPT (dots).
 - **Nhiều màn hình.** Tự nhận các màn hình đang cắm, vẽ thành sơ đồ trong Cài đặt; chọn riêng cạnh dưới mỗi màn hiện gì.
@@ -30,7 +31,7 @@ Bộ cài chưa có chứng chỉ ký số trả phí nên Windows có thể bá
 
 ## Quyền riêng tư
 
-Constellation không có tài khoản, không quảng cáo, không thu thập dữ liệu và không tự kết nối mạng. Để vẽ thanh, ứng dụng đọc ngay trên máy: tiêu đề cửa sổ, số thông báo, ứng dụng nào đang dùng micro, và nếu máy có Claude Code thì đọc phần cuối của phiên làm việc gần nhất để báo khi xong việc. Những thứ này không được lưu lại hay gửi đi đâu. Khi nói chuyện với nhân vật, ứng dụng mở trang của trợ lý bạn chọn (Claude Duet hoặc ChatGPT) trong Chrome, dùng tài khoản của chính bạn ở đó, và bấm nút nói chuyện giúp. Không cần khóa API. Cài đặt và nhật ký lỗi nằm trong `%LOCALAPPDATA%\Constellation`. Trang web và công cụ dòng lệnh chính thức của các dịch vụ AI chỉ kết nối tới dịch vụ của chúng khi bạn dùng tính năng đó.
+Constellation không có tài khoản, không quảng cáo, không thu thập dữ liệu và không tự kết nối mạng. Để vẽ thanh, ứng dụng đọc ngay trên máy: tiêu đề cửa sổ, số thông báo, ứng dụng nào đang dùng micro, bài hát hay video đang phát (chỉ khi mở thẻ phần cứng), và nếu máy có Claude Code thì đọc phần cuối của phiên làm việc gần nhất để báo khi xong việc. Những thứ này không được lưu lại hay gửi đi đâu. Khi nói chuyện với nhân vật, ứng dụng mở trang của trợ lý bạn chọn (Claude Duet hoặc ChatGPT) trong Chrome, dùng tài khoản của chính bạn ở đó, và bấm nút nói chuyện giúp. Không cần khóa API. Cài đặt và nhật ký lỗi nằm trong `%LOCALAPPDATA%\Constellation`. Trang web và công cụ dòng lệnh chính thức của các dịch vụ AI chỉ kết nối tới dịch vụ của chúng khi bạn dùng tính năng đó.
 
 ## Yêu cầu
 

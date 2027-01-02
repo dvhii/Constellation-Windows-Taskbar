@@ -11,7 +11,8 @@ A living taskbar for Windows 10 and 11. It takes the place of the Windows taskba
 ## What it does
 
 - **Your apps, in groups.** Browsers with their profiles, everyday apps, messaging and AI. Drag to reorder, right-click for the same commands as on the Windows taskbar, hover for live previews.
-- **What is going on, at a glance.** Unread counts, downloads, CPU, RAM and GPU, network, sound, battery, and which app is using the microphone.
+- **Songs and videos at hand.** Hover the hardware bars to see what plays on YouTube in a browser or on Spotify, and go back, pause or skip.
+- **What is going on, at a glance.** Unread counts, downloads, CPU, RAM and GPU with their temperatures, network, sound, battery, and which app is using the microphone.
 - **AI limits.** A ring shows how much of a ChatGPT/Codex, Claude or Antigravity plan is left. See [docs/limits.md](docs/limits.md).
 - **A companion with a nature of its own.** Hey Tiger rolls about and plays. Jackie the mouse startles easily and loves cheese. Sprout the buffalo carries rice, unhurried. Dreamy the cat stalks your pointer. Cloudy the dragon rides a cloud and breathes fire. Berry the snake looks for clues. Breeze the horse jumps rails. Daisy the goat climbs whatever is stacked. Popcorn the monkey swings from windows. Sunny the rooster crows and rings the hour. Speckles the dog runs after a ball. Avo the pig eats, rolls and naps on an avocado. Pick one, or follow the animal of the year. They all tell you about new messages and can be picked up with the mouse. Click to talk to the assistant you choose in Chrome: Claude Duet, or your personal assistant in ChatGPT (dots).
 - **Made for several screens.** Connected displays are found by themselves and shown on a map in Settings; choose what each one shows at the bottom.
@@ -30,7 +31,7 @@ To remove it: Windows **Settings → Apps → Installed apps → Constellation �
 
 ## Privacy
 
-Constellation has no account, no advertising and no telemetry, and makes no network connections of its own. To draw the bar it reads, on your computer only: window titles, notification counts, which app is using the microphone, and, if Claude Code is installed, the end of its latest session record to tell you when it has finished. None of this is stored or sent anywhere. When you talk to a character, it opens the page of the assistant you chose (Claude Duet or ChatGPT) in Chrome, signed in with your own account there, and presses the talk button for you. It needs no API key. Settings and an error log stay in `%LOCALAPPDATA%\Constellation`. Web pages and the official AI command-line tools connect to their own services when you use those features.
+Constellation has no account, no advertising and no telemetry, and makes no network connections of its own. To draw the bar it reads, on your computer only: window titles, notification counts, which app is using the microphone, the song or video being played (only while the hardware card is open), and, if Claude Code is installed, the end of its latest session record to tell you when it has finished. None of this is stored or sent anywhere. When you talk to a character, it opens the page of the assistant you chose (Claude Duet or ChatGPT) in Chrome, signed in with your own account there, and presses the talk button for you. It needs no API key. Settings and an error log stay in `%LOCALAPPDATA%\Constellation`. Web pages and the official AI command-line tools connect to their own services when you use those features.
 
 ## Requirements
 
